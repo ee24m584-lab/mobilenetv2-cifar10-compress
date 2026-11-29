@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+data/
+wandb/
+*.log
+.venv/
+checkpoints/*
+!checkpoints/mbv2_baseline.pt
+!checkpoints/mbv2_baseline_history.json
